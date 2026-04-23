@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
+import profileImg from '../assets/profile.jpg.jpeg';
 
 const Hero = () => {
-  const profileImage = "/src/assets/profile.jpg.jpeg";
-  const fallbackImage = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=400&h=400&q=80";
+  const profileImage = profileImg;
 
   return (
     <motion.section 
@@ -32,7 +32,6 @@ const Hero = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-white/20 to-transparent rounded-full opacity-50 group-hover/avatar:opacity-100 transition-opacity duration-500 z-10" />
           <img 
             src={profileImage} 
-            onError={(e) => { e.target.src = fallbackImage; }}
             alt="Neha Akram Khan Profile" 
             className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-2 border-white/20 relative z-20 transition-all duration-700 mx-auto group-hover/avatar:scale-105"
           />
